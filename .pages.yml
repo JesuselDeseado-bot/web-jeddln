@@ -74,36 +74,26 @@ content:
 
   - name: sermons
     label: Prédicas y enseñanzas
-    type: collection
-    path: data/sermons
-    filename: "{primary}.json"
-    format: json
-    view:
-      fields: [title, date, verse]
-      default: { sort: date, order: desc }
+    type: file
+    path: data/sermons.json
+    list: true
     fields:
       - { name: title, label: Título de la prédica, type: string, required: true }
       - { name: date, label: Fecha, type: date }
       - { name: verse, label: Palabra central, type: string }
       - { name: pastor, label: Predicador, type: string }
       - { name: body, label: Desarrollo y reflexión, type: rich-text }
-      - { name: primary, label: Nombre de archivo, type: string, hidden: true }
 
   - name: events
     label: Eventos
-    type: collection
-    path: data/events
-    filename: "{primary}.json"
-    format: json
-    view:
-      fields: [title, date, time]
-      default: { sort: date, order: asc }
+    type: file
+    path: data/events.json
+    list: true
     fields:
       - { name: title, label: Nombre del evento, type: string, required: true }
       - { name: date, label: Fecha, type: date }
       - { name: time, label: Horario, type: string }
       - { name: description, label: Descripción, type: text }
-      - { name: primary, label: Nombre de archivo, type: string, hidden: true }
 
 settings:
   content:
