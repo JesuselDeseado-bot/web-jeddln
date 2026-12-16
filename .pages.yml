@@ -1,0 +1,110 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: site
+    label: Contenido del sitio
+    type: file
+    path: data/site.json
+    fields:
+      - name: hero
+        label: Portada
+        type: object
+        fields:
+          - { name: eyebrow, label: Texto superior, type: string }
+          - { name: title, label: Título principal, type: string }
+          - { name: copy, label: Texto de bienvenida, type: text }
+          - name: slides
+            label: Imágenes de portada
+            type: image
+            list: true
+      - name: welcome
+        label: Bienvenida
+        type: object
+        fields:
+          - { name: title, label: Título, type: string }
+          - { name: text, label: Texto, type: text }
+      - name: about
+        label: Quiénes somos
+        type: object
+        fields:
+          - { name: title, label: Título, type: string }
+          - { name: text, label: Texto, type: text }
+      - name: meetings
+        label: Reuniones
+        type: object
+        fields:
+          - { name: title, label: Título, type: string }
+          - { name: intro, label: Introducción, type: text }
+          - { name: card_title, label: Título del recuadro, type: string }
+          - { name: details, label: Días y horarios, type: text }
+      - name: location
+        label: Ubicación
+        type: object
+        fields:
+          - { name: title, label: Título, type: string }
+          - { name: text, label: Texto, type: text }
+          - { name: address, label: Dirección, type: text }
+          - { name: map_title, label: Título del mapa, type: string }
+          - { name: map_note, label: Nota de ubicación, type: string }
+      - name: teachings
+        label: Presentación de prédicas
+        type: object
+        fields:
+          - { name: card_title, label: Título, type: string }
+          - { name: intro, label: Introducción, type: text }
+          - { name: placeholder_title, label: Texto inicial del título, type: string }
+          - { name: placeholder_verse, label: Texto inicial de palabra central, type: string }
+          - { name: note, label: Nota, type: text }
+      - name: ministries
+        label: Ministerios
+        type: object
+        fields:
+          - { name: title, label: Título, type: string }
+          - { name: text, label: Texto, type: text }
+      - name: contact
+        label: Contacto
+        type: object
+        fields:
+          - { name: title, label: Título, type: string }
+          - { name: text, label: Texto, type: text }
+          - { name: instagram, label: Enlace de Instagram, type: string }
+          - { name: whatsapp, label: Número o enlace de WhatsApp, type: string }
+
+  - name: sermons
+    label: Prédicas y enseñanzas
+    type: collection
+    path: data/sermons
+    filename: "{primary}.json"
+    format: json
+    view:
+      fields: [title, date, verse]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Título de la prédica, type: string, required: true }
+      - { name: date, label: Fecha, type: date }
+      - { name: verse, label: Palabra central, type: string }
+      - { name: pastor, label: Predicador, type: string }
+      - { name: body, label: Desarrollo y reflexión, type: rich-text }
+      - { name: primary, label: Nombre de archivo, type: string, hidden: true }
+
+  - name: events
+    label: Eventos
+    type: collection
+    path: data/events
+    filename: "{primary}.json"
+    format: json
+    view:
+      fields: [title, date, time]
+      default: { sort: date, order: asc }
+    fields:
+      - { name: title, label: Nombre del evento, type: string, required: true }
+      - { name: date, label: Fecha, type: date }
+      - { name: time, label: Horario, type: string }
+      - { name: description, label: Descripción, type: text }
+      - { name: primary, label: Nombre de archivo, type: string, hidden: true }
+
+settings:
+  content:
+    merge: true
