@@ -15,3 +15,10 @@
 
 .hero-copy-line{display:block;white-space:nowrap}
 @media(max-width:600px){.hero-copy-line{white-space:normal}}
+
+/* Contenido incorporado desde Pages CMS */
+.hero h1[data-content], .section-pad h2[data-content]{white-space:pre-line}
+.event-entry,.sermon-entry{max-width:760px;margin:18px auto;padding:24px;text-align:left;border:1px solid rgba(201,169,110,.45);background:rgba(255,255,255,.04)}
+.event-entry h3,.sermon-entry h4{font:600 22px var(--serif);margin:0 0 8px;color:var(--gold-light)}
+.event-entry p,.sermon-entry p,.sermon-body{font-size:13px;color:rgba(255,255,255,.76);white-space:pre-line}
+.sermon-verse{font-weight:700;color:var(--gold-light)!important}
