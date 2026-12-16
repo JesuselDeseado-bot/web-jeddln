@@ -82,7 +82,7 @@ content:
       - { name: date, label: Fecha, type: date }
       - { name: verse, label: Palabra central, type: string }
       - { name: pastor, label: Predicador, type: string }
-      - { name: body, label: Desarrollo y reflexión, type: rich-text }
+      - { name: body, label: Desarrollo y reflexión, type: text }
 
   - name: events
     label: Eventos
