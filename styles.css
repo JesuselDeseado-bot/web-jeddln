@@ -12,3 +12,6 @@
 .reading-fields strong{font:500 18px var(--serif);color:#fff}
 .reading-note{margin:28px 0 0;padding-left:16px;border-left:2px solid var(--gold);font-size:12px;line-height:1.7;color:rgba(255,255,255,.62)}
 @media(max-width:600px){.reading-fields{grid-template-columns:1fr;gap:18px}.sermon-reading{padding:26px 22px}}
+
+.hero-copy-line{display:block;white-space:nowrap}
+@media(max-width:600px){.hero-copy-line{white-space:normal}}
