@@ -31,9 +31,9 @@
     <section class="hero" id="inicio" aria-label="Bienvenida">
       <div class="hero-shade"></div>
       <div class="hero-content">
-        <p class="eyebrow">BIENVENIDOS A CASA</p>
-        <h1>Una familia,<br><em>una fe,</em> un propósito.</h1>
-        <p class="hero-copy">Hay un lugar para vos, queremos caminar juntos.<span class="hero-copy-line">Gente imperfecta sirviendo al Dios perfecto.</span></p>
+        <p class="eyebrow" data-content="hero.eyebrow">BIENVENIDOS A CASA</p>
+        <h1 data-content="hero.title">Una familia,<br><em>una fe,</em> un propósito.</h1>
+        <p class="hero-copy" data-content="hero.copy">Hay un lugar para vos, queremos caminar juntos.<span class="hero-copy-line">Gente imperfecta sirviendo al Dios perfecto.</span></p>
         <div class="hero-actions">
           <a class="button button-gold" href="#reuniones">Conocé nuestras reuniones</a>
           <a class="button button-outline" href="#nosotros">Conocé nuestra iglesia</a>
@@ -49,8 +49,8 @@
 
     <section class="welcome section-pad">
       <p class="eyebrow dark">UN LUGAR PARA VOS</p>
-      <h2>¡Qué bueno que llegaste!</h2>
-      <p class="section-intro">Somos una comunidad que desea seguir a Jesús, compartir su amor y ser una familia donde cada persona pueda encontrar un lugar.</p>
+      <h2 data-content="welcome.title">¡Qué bueno que llegaste!</h2>
+      <p class="section-intro" data-content="welcome.text">Somos una comunidad que desea seguir a Jesús, compartir su amor y ser una familia donde cada persona pueda encontrar un lugar.</p>
       <a class="text-link" href="#nosotros">Descubrí quiénes somos <span>↗</span></a>
     </section>
 
@@ -58,19 +58,19 @@
       <div class="about-image" role="img" aria-label="Comunidad reunida en un encuentro"></div>
       <div class="about-copy">
         <p class="eyebrow">QUIÉNES SOMOS</p>
-        <h2>Una iglesia,<br>una familia.</h2>
-        <p>Creemos en Jesús y en el valor de caminar juntos. Este espacio es para conocernos, compartir nuestra fe y acercarte a la vida de nuestra comunidad.</p>
+        <h2 data-content="about.title">Una iglesia,<br>una familia.</h2>
+        <p data-content="about.text">Creemos en Jesús y en el valor de caminar juntos. Este espacio es para conocernos, compartir nuestra fe y acercarte a la vida de nuestra comunidad.</p>
         <p class="pending-note">Nuestra historia, misión y visión se incorporarán aquí con la información oficial de la iglesia.</p>
       </div>
     </section>
 
     <section class="meetings section-pad" id="reuniones">
       <p class="eyebrow">TE ESPERAMOS</p>
-      <h2>Nuestros encuentros</h2>
-      <p class="section-intro">Pronto vas a encontrar acá los días, horarios y detalles actualizados de nuestras reuniones.</p>
+      <h2 data-content="meetings.title">Nuestros encuentros</h2>
+      <p class="section-intro" data-content="meetings.intro">Pronto vas a encontrar acá los días, horarios y detalles actualizados de nuestras reuniones.</p>
       <div class="meeting-card">
         <span class="meeting-icon">✦</span>
-        <div><h3>Días y horarios</h3><p>Información de reuniones pendiente de confirmar.</p></div>
+        <div><h3 data-content="meetings.card_title">Días y horarios</h3><p data-content="meetings.details">Información de reuniones pendiente de confirmar.</p></div>
         <span class="meeting-tag">PRÓXIMAMENTE</span>
       </div>
     </section>
@@ -78,11 +78,11 @@
     <section class="location section-pad">
       <div>
         <p class="eyebrow dark">CÓMO LLEGAR</p>
-        <h2>Nos encantaría<br>recibirte.</h2>
-        <p>Estamos preparando la información para que puedas encontrarnos fácilmente.</p>
-        <p class="pending-note">La dirección y el enlace de ubicación se agregarán cuando estén confirmados.</p>
+        <h2 data-content="location.title">Nos encantaría<br>recibirte.</h2>
+        <p data-content="location.text">Estamos preparando la información para que puedas encontrarnos fácilmente.</p>
+        <p class="pending-note" data-content="location.address">La dirección y el enlace de ubicación se agregarán cuando estén confirmados.</p>
       </div>
-      <div class="map-placeholder"><span class="map-pin">⌖</span><strong>Ubicación de la iglesia</strong><small>Dirección pendiente de confirmar</small></div>
+      <div class="map-placeholder"><span class="map-pin">⌖</span><strong data-content="location.map_title">Ubicación de la iglesia</strong><small data-content="location.map_note">Dirección pendiente de confirmar</small></div>
     </section>
 
     <section class="teachings section-pad" id="ensenanzas">
@@ -91,14 +91,14 @@
       <p class="section-intro">Reflexiones, apuntes y mensajes para leer, compartir y seguir creciendo en la Palabra.</p>
       <article class="sermon-reading">
         <div class="reading-kicker">UN ESPACIO PARA LA PALABRA</div>
-        <h3>Enseñanzas para leer y reflexionar</h3>
-        <p class="reading-lead">En este espacio vamos a compartir el contenido escrito de nuestras prédicas: pasajes bíblicos, reflexiones y enseñanzas para que puedas volver a leerlas y compartirlas.</p>
+        <h3 data-content="teachings.card_title">Enseñanzas para leer y reflexionar</h3>
+        <p class="reading-lead" data-content="teachings.intro">En este espacio vamos a compartir el contenido escrito de nuestras prédicas: pasajes bíblicos, reflexiones y enseñanzas para que puedas volver a leerlas y compartirlas.</p>
         <div class="reading-rule"></div>
         <div class="reading-fields">
-          <div><span>TÍTULO DEL MENSAJE</span><strong>Próximamente</strong></div>
-          <div><span>PALABRA CENTRAL</span><strong>Próximamente</strong></div>
+          <div><span>TÍTULO DEL MENSAJE</span><strong data-content="teachings.placeholder_title">Próximamente</strong></div>
+          <div><span>PALABRA CENTRAL</span><strong data-content="teachings.placeholder_verse">Próximamente</strong></div>
         </div>
-        <p class="reading-note">Muy pronto vas a encontrar acá los textos de las prédicas de nuestra iglesia.</p>
+        <p class="reading-note" data-content="teachings.note">Muy pronto vas a encontrar acá los textos de las prédicas de nuestra iglesia.</p>
       </article>
     </section>
 
@@ -106,22 +106,22 @@
       <p class="eyebrow dark">VIVÍ LA COMUNIDAD</p>
       <h2>Próximos eventos</h2>
       <p class="section-intro">Encuentros, actividades y momentos para compartir. Las próximas fechas se publicarán aquí.</p>
-      <div class="event-empty">Estamos preparando las próximas actividades.</div>
+      <div class="event-empty" id="event-list">Estamos preparando las próximas actividades.</div>
     </section>
 
     <section class="ministries section-pad">
       <p class="eyebrow">SOMOS PARTE</p>
-      <h2>Hay un lugar para cada uno</h2>
-      <p class="section-intro">Pronto vas a poder conocer los ministerios y actividades de nuestra comunidad.</p>
+      <h2 data-content="ministries.title">Hay un lugar para cada uno</h2>
+      <p class="section-intro" data-content="ministries.text">Pronto vas a poder conocer los ministerios y actividades de nuestra comunidad.</p>
     </section>
 
     <section class="contact section-pad" id="contacto">
       <p class="eyebrow">CONECTEMOS</p>
-      <h2>Nos gustaría<br>conocerte.</h2>
-      <p class="section-intro">Si querés saber más sobre nuestra iglesia, pronto vas a encontrar acá nuestros canales oficiales de contacto.</p>
+      <h2 data-content="contact.title">Nos gustaría<br>conocerte.</h2>
+      <p class="section-intro" data-content="contact.text">Si querés saber más sobre nuestra iglesia, pronto vas a encontrar acá nuestros canales oficiales de contacto.</p>
       <div class="contact-actions">
-        <span class="social-placeholder">Instagram · enlace pendiente</span>
-        <span class="social-placeholder">WhatsApp · número pendiente</span>
+        <a class="social-placeholder" data-contact="instagram" href="#" hidden>Instagram</a>
+        <a class="social-placeholder" data-contact="whatsapp" href="#" hidden>WhatsApp</a>
       </div>
     </section>
   </main>
