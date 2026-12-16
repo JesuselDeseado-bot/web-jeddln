@@ -1,7 +1,7 @@
 {
   "hero": {
     "eyebrow": "BIENVENIDOS A CASA",
-    "title": "Una familia,\\nuna fe, un propósito.",
+    "title": "Una familia,\nuna fe, un propósito.",
     "copy": "Hay un lugar para vos, queremos caminar juntos. Gente imperfecta sirviendo al Dios perfecto.",
     "slides": [
       "https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=2000&q=85",
@@ -14,7 +14,7 @@
     "text": "Somos una comunidad que desea seguir a Jesús, compartir su amor y ser una familia donde cada persona pueda encontrar un lugar."
   },
   "about": {
-    "title": "Una iglesia,\\nuna familia.",
+    "title": "Una iglesia,\nuna familia.",
     "text": "Creemos en Jesús y en el valor de caminar juntos. Este espacio es para conocernos, compartir nuestra fe y acercarte a la vida de nuestra comunidad."
   },
   "meetings": {
@@ -24,7 +24,7 @@
     "details": "Información de reuniones pendiente de confirmar."
   },
   "location": {
-    "title": "Nos encantaría\\nrecibirte.",
+    "title": "Nos encantaría\nrecibirte.",
     "text": "Estamos preparando la información para que puedas encontrarnos fácilmente.",
     "address": "La dirección y el enlace de ubicación se agregarán cuando estén confirmados.",
     "map_title": "Ubicación de la iglesia",
@@ -42,7 +42,7 @@
     "text": "Pronto vas a poder conocer los ministerios y actividades de nuestra comunidad."
   },
   "contact": {
-    "title": "Nos gustaría\\nconocerte.",
+    "title": "Nos gustaría\nconocerte.",
     "text": "Si querés saber más sobre nuestra iglesia, pronto vas a encontrar acá nuestros canales oficiales de contacto.",
     "instagram": "",
     "whatsapp": ""
