@@ -16,8 +16,8 @@ content:
           - { name: title, label: Título principal, type: string }
           - { name: copy, label: Texto de bienvenida, type: text }
           - name: slides
-            label: Imágenes de portada
-            type: image
+            label: URL de imágenes de portada
+            type: string
             list: true
       - name: welcome
         label: Bienvenida
