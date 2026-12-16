@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "eyebrow": "BIENVENIDOS A CASA",
+    "title": "Una familia, una fe, un propósito.",
+    "copy": "Hay un lugar para vos, queremos caminar juntos. Gente imperfecta sirviendo al Dios perfecto.",
+    "slides": [
+      "https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=2000&q=85",
+      "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=2000&q=85",
+      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2000&q=85"
+    ]
+  },
+  "welcome": {
+    "title": "¡Qué bueno que llegaste!",
+    "text": "Somos una comunidad que desea seguir a Jesús, compartir su amor y ser una familia donde cada persona pueda encontrar un lugar."
+  },
+  "about": {
+    "title": "Una iglesia, una familia.",
+    "text": "Creemos en Jesús y en el valor de caminar juntos. Este espacio es para conocernos, compartir nuestra fe y acercarte a la vida de nuestra comunidad."
+  },
+  "meetings": {
+    "title": "Nuestros encuentros",
+    "intro": "Pronto vas a encontrar acá los días, horarios y detalles actualizados de nuestras reuniones.",
+    "card_title": "Días y horarios",
+    "details": "Información de reuniones pendiente de confirmar."
+  },
+  "location": {
+    "title": "Nos encantaría recibirte.",
+    "text": "Estamos preparando la información para que puedas encontrarnos fácilmente.",
+    "address": "La dirección y el enlace de ubicación se agregarán cuando estén confirmados.",
+    "map_title": "Ubicación de la iglesia",
+    "map_note": "Dirección pendiente de confirmar"
+  },
+  "teachings": {
+    "card_title": "Enseñanzas para leer y reflexionar",
+    "intro": "En este espacio vamos a compartir el contenido escrito de nuestras prédicas: pasajes bíblicos, reflexiones y enseñanzas para que puedas volver a leerlas y compartirlas.",
+    "placeholder_title": "Próximamente",
+    "placeholder_verse": "Próximamente",
+    "note": "Muy pronto vas a encontrar acá los textos de las prédicas de nuestra iglesia."
+  },
+  "ministries": {
+    "title": "Hay un lugar para cada uno",
+    "text": "Pronto vas a poder conocer los ministerios y actividades de nuestra comunidad."
+  },
+  "contact": {
+    "title": "Nos gustaría conocerte.",
+    "text": "Si querés saber más sobre nuestra iglesia, pronto vas a encontrar acá nuestros canales oficiales de contacto.",
+    "instagram": "",
+    "whatsapp": ""
+  }
+}
